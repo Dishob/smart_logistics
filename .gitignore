@@ -1,0 +1,13 @@
+
+# Environment file — contains MySQL password
+.env
+
+# Python cache folders
+__pycache__/
+*.pyc
+
+# Virtual environment folder
+venv/
+
+# VS Code settings
+.vscode/
