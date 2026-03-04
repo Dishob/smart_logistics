@@ -1,11 +1,11 @@
-# 🚚 Smart Logistics Management & Analytics Platform
+# Smart Logistics Management & Analytics Platform
 
 A end-to-end logistics analytics platform built with **Python**, **MySQL**, and **Streamlit**.  
 It loads shipment, courier, route, warehouse and cost data into a MySQL database and presents an interactive dashboard with live filters, KPI cards, and charts.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 smart_logistics/
@@ -33,22 +33,13 @@ smart_logistics/
 
 ```
 
----
 
-## ⚙️ Prerequisites
-
-- Python 3.9 or higher
-- MySQL 8.0 or higher (running locally or remotely)
-- pip
-
----
-
-## 🚀 Setup & Installation
+## Setup & Installation
 
 ### 1. Clone 
 
 ```bash
-git clone https://github.com/your-username/smart_logistics.git
+git clone  https://github.com/Dishob/smart_logistics.git
 ```
 
 ### 2. Install dependencies
@@ -57,7 +48,7 @@ git clone https://github.com/your-username/smart_logistics.git
 pip install -r requirements.txt
 ```
 
-### 3. Configure your database credentials
+### 3. Configure database credentials
 
 A sample file `.env_sample` is included in the project root. Copy it and rename it to `.env`, then fill in your MySQL credentials:
 
@@ -69,21 +60,7 @@ copy .env_sample .env
 cp .env_sample .env
 ```
 
-Then open `.env` and update the values:
-
-```env
-
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `DB_HOST` | MySQL server host | `localhost` |
-| `DB_PORT` | MySQL server port | `3306` |
-| `DB_USER` | MySQL username | `root` |
-| `DB_PASSWORD` | MySQL password | *(your password)* |
-| `DB_NAME` | Database name to create/use | `smart_logistics` |
-
-> The `.env` file is listed in `.gitignore` and will never be committed to Git. Only `.env_sample` (which contains no real credentials) should be committed.
-
-### 5. Run the project
+### 4. Run the project
 
 ```bash
 python main.py
